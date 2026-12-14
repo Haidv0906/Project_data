@@ -19,7 +19,7 @@ tạo một bảng có dạng.
 |sai_mat_khau||số lỗi sai mật khẩu|
 |gio_trong_ngay||24 giwof trong ngày|
 
-tính trung vị các lỗi theo 24 giờ trong ngày
+- tính trung vị các lỗi theo 24 giờ trong ngày
 - B3: Tạo các đặc trưng: tổng lỗi, số IP gây lỗi, số lỗi của IP nhiều nhất, số lỗi sai số điện thoại, số tài khoản bị thử.
 tính trung vị của mỗi đặc trưng theo từng giờ trong ngày để xác định các giờ bất thường.
 tính điểm các giờ theo công thức z = (h[col] - median) / (1.4826 * m) sau đó lấy lớn nhất
