@@ -1,6 +1,6 @@
 **README**
 # Kiểm tra đăng nhập bất thường
-Dự án phát hiện bất thường khi đăng nhập từ khâu lọc nhiễu lỗi giả và khám phá dữ liệu theo giờ đến chấm điểm bất thường ở cấp khung giờ và từng request đáng ngờ. Giúp nhận diện sớm các hành vi tấn công.
+Dự án phát hiện bất thường khi đăng nhập từ lọc nhiễu lỗi giả và khám phá dữ liệu theo giờ đến chấm điểm bất thường ở các khung giờ và từng request đáng ngờ. Giúp nhận diện sớm các hành vi tấn công.
 
 
 ## Cấu trúc thư mục:
@@ -28,6 +28,6 @@ PROJECT/
 
 ## Phương pháp
 - Lọc lỗi giả: bỏ lỗi `EXPIRED_OTP` xảy ra trong 10 giây sau một lần OTP thành công của cùng thiết bị
-- Đặc trưng theo giờ: tổng lỗi, số IP gây lỗi, số lỗi của IP nhiều nhất, số lỗi sai số điện thoại, số tài khoản bị thử
+- Đặc trưng : tổng lỗi, số IP gây lỗi, số lỗi của IP nhiều nhất, số lỗi sai số điện thoại, số tài khoản bị thử
 - Điểm giờ: tính trung vị của các đặc trưng theo từng giờ rồi chấm điểm bằng công thức 
 - Điểm request: Giờ có điểm >= 40 được coi là bất thường, request có điểm cao hơn nếu IP gửi nhiều request, thử nhiều tài khoản, và giờ đó càng bất thường

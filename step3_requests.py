@@ -12,8 +12,8 @@ print(f"{len(gio_xau)} , {len(gio)}")
 
 cand = loi[loi.hour.isin(gio_xau.index)].copy() #lấy lỗi thật
 
-moi_ip = cand.groupby(["hour", "ip_id"]).agg(n_req=("event_id", "size"),n_tai_khoan=("target_id", "nunique")).reset_index()
-cand = cand.merge(moi_ip, on=["hour", "ip_id"])
+ip = cand.groupby(["hour", "ip_id"]).agg(n_req=("event_id", "size"),n_tai_khoan=("target_id", "nunique")).reset_index()
+cand = cand.merge(ip, on=["hour", "ip_id"])
 cand["diem_gio"] = cand.hour.map(gio_xau.score_z)
 
 cand["score"] = np.log1p(cand.n_req) + np.log1p(cand.n_tai_khoan) + 0.1 * np.log1p(cand.diem_gio)
