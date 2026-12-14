@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from common import OUT, load_events, lay_loi_that
 
-NGUONG = 20   # giờ có score_z >= 20 là giờ bất thường 
+NGUONG = 40   # giờ có score_z >= 40 là giờ bất thường // chưa chắc chắn 
 
 df = load_events()
 loi = lay_loi_that(df)
