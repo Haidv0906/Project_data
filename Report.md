@@ -34,6 +34,7 @@ tính điểm request: cand["score"] = np.log1p(cand.n_req) + np.log1p(cand.n_ta
 |np.log1p(n_req)||ip gửi nhiều request|
 |np.log1p(n_tai_khoan)||ip gửi nhiều tài khoản|
 |np.log1p(diem_gio)||thêm điểm của giờ|
+- những request có điểm cao là những request đáng ngờ.
 
 # Điểm chưa chắc chắn:
 
