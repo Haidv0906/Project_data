@@ -4,20 +4,21 @@ Dự án phát hiện bất thường khi đăng nhập từ lọc nhiễu lỗi
 
 
 ## Cấu trúc thư mục:
+```text
 PROJECT/
-- ├── data/
-- │   └── login_events.csv          # Dữ liệu sự kiện đăng nhập đầu vào
-- ├── output/
-- │   ├── login.db                  # Cơ sở dữ liệu 
-- │   ├── hour_features.csv         # Đặc trưng và điểm bất thường theo giờ
-- │   ├── anomalous_hours.csv       # Điểm bất thường của các giờ 
-- │   └── suspicious_requests.csv   # Điểm của request đáng ngờ
-- └── python/
--     ├── venv/                     # Môi trường ảo 
--     ├── common.py                 # Đọc dữ liệu, chuẩn hóa thời gian và lọc lỗi giả
--     ├── step1_eda.py              # Nạp dữ liệu vào SQLite và thống kê lỗi theo giờ
--     ├── step2_hours.py            # Chấm điểm theo giờ 
--     └── step3_requests.py         # Chấm điểm request đáng ngờ 
+├── data/
+│   └── login_events.csv          # Dữ liệu sự kiện đăng nhập đầu vào
+├── output/
+│   ├── login.db                  # Cơ sở dữ liệu 
+│   ├── hour_features.csv         # Đặc trưng và điểm bất thường theo giờ
+│   ├── anomalous_hours.csv       # Điểm bất thường của các giờ 
+│   └── suspicious_requests.csv   # Điểm của request đáng ngờ
+└── python/
+      ├── venv/                     # Môi trường ảo 
+      ├── common.py                 # Đọc dữ liệu, chuẩn hóa thời gian và lọc lỗi giả
+      ├── step1_eda.py              # Nạp dữ liệu vào SQLite và thống kê lỗi theo giờ
+      ├── step2_hours.py            # Chấm điểm theo giờ 
+      └── step3_requests.py         # Chấm điểm request đáng ngờ 
 
 ## Cách cài đặt và chạy
 - pip install pandas numpy
