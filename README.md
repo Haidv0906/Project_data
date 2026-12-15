@@ -19,7 +19,7 @@ PROJECT/
       ├── step1_eda.py              # Nạp dữ liệu vào SQLite và thống kê lỗi theo giờ
       ├── step2_hours.py            # Chấm điểm theo giờ 
       └── step3_requests.py         # Chấm điểm request đáng ngờ 
-
+```
 ## Cách cài đặt và chạy
 - pip install pandas numpy
 - Chạy common.py  # tạo các đường dẫn và các hàm cần dùng
